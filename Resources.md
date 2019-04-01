@@ -12,7 +12,7 @@
 - CoCoA+ source code obtained from mentor
 
 ## CDG
-- [Revisiting TCP Congestion Control Using Delay Gradients] (https://link.springer.com/content/pdf/10.1007/978-3-642-20798-3_25.pdf)
+- [Revisiting TCP Congestion Control Using Delay Gradients](https://link.springer.com/content/pdf/10.1007/978-3-642-20798-3_25.pdf)
 - [CDG Implementation](https://github.com/knneth/cdg)
 
 ## CoCoA++
