@@ -14,3 +14,9 @@
 - Understood the integration of CoCoA and CDG and its implementation
 - Consulted the mentor to understand how to do simulations in cooja
 - Ran the experiment for CoAP and CoCoA++ using the simulator and recorded the results.
+
+## Week 3: 30th March - 5th April 2019
+- Identified a potential bug in the implementation, intimidated it to Mentor. 
+- Mentor told that some limit is kept hence not a bug
+- Ran the experiment for 1 hour and gave the results to the linear regression model. Results of the experiment are recorded [here](https://docs.google.com/document/d/10t2DyBAn-bfNznvJXD5D_2NxRSsN_4in2qTYyVbLBg8/edit)
+- Proposed a Mechanism to do adaptive backoff assuming limit is considered.
