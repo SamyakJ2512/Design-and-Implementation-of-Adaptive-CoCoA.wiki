@@ -4,4 +4,4 @@ My attempt is to design and implement an Adaptive CoCoA++ algorithm for IoT netw
 - [Progress](Progress)
 - [Resources](Resources)
 - **Documentation**
-  - [CoAP](CoAP)
+  - [CoAP](https://docs.google.com/document/d/1LqGiFw-oGanDbfXPBVg2oRmSPcnoAdzLTa4xbXCzKM4/edit)
