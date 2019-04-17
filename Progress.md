@@ -20,3 +20,9 @@
 - Mentor told that some limit is kept hence not a bug
 - Ran the experiment for 1 hour and gave the results to the linear regression model. Results of the experiment are recorded [here](https://docs.google.com/document/d/10t2DyBAn-bfNznvJXD5D_2NxRSsN_4in2qTYyVbLBg8/edit)
 - Proposed a Mechanism to do adaptive backoff assuming limit is considered.
+
+## Week 4: 6th April - 12th April 2019
+- Discussed the proposed mechanism with the mentor. 
+- Prepared a google doc to note down the mechanism. [Link here](https://docs.google.com/document/d/1w2-BtcM15ByKQ9puG4dIPWxJ1nXCvk1GpB_eXiHz444/edit)
+- Implemented the above mechanism and noted the result.
+
