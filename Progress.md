@@ -26,3 +26,8 @@
 - Prepared a google doc to note down the mechanism. [Link here](https://docs.google.com/document/d/1w2-BtcM15ByKQ9puG4dIPWxJ1nXCvk1GpB_eXiHz444/edit)
 - Implemented the above mechanism and noted the result.
 
+## Week 5: 25th April - 1st May 2019
+- Fined tuned the implementation to remove all the bugs.
+- Fixed floating point arithmetic by using fixed-point arithmetic. More details [here](https://docs.google.com/document/d/1Xm-NfwKJ6GshWpNIxXu2NPTjE_Lmfjks-xaifOtFHwg/edit) 
+- Ran the code on a dumbbell topology and compared the results with CoCoA++. [Link here](https://docs.google.com/document/d/1mmY6JE2Rn7s-JO4HIhrSmulk9ZT_BP4yG7SCnbGbkoo/edit)
+
